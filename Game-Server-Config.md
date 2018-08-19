@@ -22,7 +22,7 @@ Email alert:         off
 Pushbullet alert:    off
 Update on start:     off
 Location:            /home/gmodserver
-Config file:         /home/gmodserver/serverfiles/garrysmod/cfg/gmod-server.cfg
+Config file:         /home/gmodserver/serverfiles/garrysmod/cfg/gmodserver.cfg
 ````
 
 # LinuxGSM custom config files
