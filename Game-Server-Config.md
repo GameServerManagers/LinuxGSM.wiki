@@ -33,7 +33,7 @@ A dedicated repository has been made so all server admins can benefit, even Wind
 This configuration file is automatically downloaded upon server installation.
 
 # Config file naming
-Whenever possible, LinuxGSM uses a custom name for configuration files that contains the "${servicename}" variable in it in order to allow the running of [[Multiple Servers]] with different config files. If the game does not allow for that, then the usual name will be used. In any case, `./gameserver details` will provide you with the config file's exact location.
+Whenever possible, LinuxGSM uses a custom name for configuration files that contains the "${servicename}" variable in it in order to allow the running of [[Multiple Game Servers]] with different config files. If the game does not allow for that, then the usual name will be used. In any case, `./gameserver details` will provide you with the config file's exact location.
 
 ### Example
 For source servers, server.cfg is not used with LinuxGSM.
