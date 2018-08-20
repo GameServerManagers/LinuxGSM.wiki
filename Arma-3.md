@@ -13,19 +13,30 @@ Starting up a headless client and having it connect to your server is easy, Crea
 > note: This guide handles the setup and connection ONLY. 
 
 >note: All references to `arma3server` are referring the script you use to start your server, not the server executable itself unless noted.
+
+### Headless Client Configuration
   
 1. Create a new server instance using LinuxGSM `./linuxgsm.sh arma3server`. This will become the headless client instance. Rename the new instance to `arma3server-hc`.
 
-Edit the config file `lgsm/config-lgsm/arma3server-hc.cfg`.
+1. Run `./arma3server-hc d` to create the configuration files we'll be working with later. Kill it once the Arma 3 server process itself starts running.
 
-Edit the `port=` increasing the number by a factor of 12 e.g 2303 becomes 2314.
+1. Edit the config file `lgsm/config-lgsm/arma3server-hc.cfg`.
+    The `port` and `ip` parameters must point to the server you want your HC to connect to. For example,
+    ```
+    ip="your.server.ip"
+    port=2302
+    ```
 
-Edit `parms=` changing it to the following. 
-```
-parms="-client -connect=${ip}:${port} -password=CHANGEME"`
-```
+1. Change the `parms` line to tell the process it's a headless client. Append the following: 
+    ```
+    fn_parms(){
+        parms="-client -connect=${ip}:${port} -password=your_server_password -mod=${your_mods_list}"
+    }
+    ```
 
-Edit the game server config for the ARMA 3 server (not the headless client) `arma3server.server.cfg`.
+### Server Configuration
+
+Edit the game server config for the ARMA 3 server `arma3server.server.cfg`.
 Add the headless client IP address to `headlessClients[]=`. If the headless client is on the same physical server as the ARMA 3 server then also add the IP it to `localClient[]=`.
 
 > note: Do not use 127.0.0.1 as the IP address.
