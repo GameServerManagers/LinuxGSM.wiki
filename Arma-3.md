@@ -30,7 +30,7 @@ Starting up a headless client and having it connect to your server is easy, Crea
 1. Change the `parms` line to tell the process it's a headless client. Append the following: 
     ```
     fn_parms(){
-        parms="-client -connect=${ip}:${port} -password=your_server_password -mod=${your_mods_list}"
+        parms="-client -connect=${ip}:${port} -password=your_server_password -mod=${mods}"
     }
     ```
 
