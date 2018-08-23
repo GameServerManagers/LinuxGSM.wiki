@@ -89,3 +89,5 @@ For more info, see [[developer-commands]].
 `./gameserver detect-deps` or `./gameserver dd`
 
 `./gameserver detect-glibc` or `./gameserver dg`
+
+`./gameserver detect-ldd` or `./gameserver dl`
