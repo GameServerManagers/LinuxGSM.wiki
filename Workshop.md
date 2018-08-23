@@ -32,9 +32,9 @@ Simply edit your [[LinuxGSM Config]]
 
 For Garry's Mod, edit those 2 lines accordingly in your [[LinuxGSM Config]]: 
 
-`workshopauth="YOUR_STEAM_API_KEY"`
+`wsapikey="YOUR_STEAM_API_KEY"`
 
-`workshopcollectionid="YOUR_COLLECTION_ID"`
+`wscollectionid="YOUR_COLLECTION_ID"`
 
 ### Counter-Strike Global Offensive
 
