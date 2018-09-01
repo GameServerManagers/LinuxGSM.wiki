@@ -56,7 +56,7 @@ crontab -e
 ````
 
 # Backups Location
-By default backups are saved in the `backup` directory.
+By default backups are saved in the `backups` directory.
 
     ├── home
     ├── csgoserver 
