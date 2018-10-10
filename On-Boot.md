@@ -5,7 +5,7 @@ Multiple options are available to run your servers on boot. Pick the one that fi
 # Crontab
 The crontab will allow you to create [[cronjobs]] that allow you to run a command on a set time or   on boot. The below examples uses `@reboot` that will run a command on boot.
 ```bash
-    @reboot '/home/username/gameserver monitor' > /dev/null 2>&1
+    @reboot /home/username/gameserver monitor > /dev/null 2>&1
 ```
 >note: Most admins will also have a timed monitor cronjob configured. If you do not want to have extra cronjobs the timed monitor will also start a server but with a timed delay.
 
