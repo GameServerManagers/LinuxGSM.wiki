@@ -239,6 +239,24 @@ This can have numerous reasons. Here are some ways do diagnose this issue:
 * Are the ports you're using free? See [[Ports]]
 * Did you wait long enough? Sometimes it's just a matter of time until your server shows up into the list
 
+WARNING: setlocale('en_US.UTF-8') failed, using locale: 'C'. International characters may not work.
+=========================================================================
+
+This error from SteamCMD means you are not using standard locales. Locales define the OS's character set in Linux. It is recommended to always use UTF-8 to prevent issues, and preferably and english one since English is universal in Linux and in the web, for example : `en_US.UTF-8`.
+
+For Debian based distro : 
+If needed, install the `locales` package and select `en_US.UTF-8`.
+````bash
+apt install locales
+````
+
+If locales package is already installed, just reconfigure it.
+````bash
+dpkg-reconfigure locales
+````
+Then select `en_US.UTF-8`.
+
+
 I get segmentation fault, how to solve this issue?
 =========================================================================
 
