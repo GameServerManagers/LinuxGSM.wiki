@@ -4,6 +4,19 @@ serverfiles/ShooterGame/Saved/Config/LinuxServer/GameUserSettings.ini
 serverfiles/ShooterGame/Saved/Config/LinuxServer/Game.ini
 ```
 
+# Change Map
+
+You can change the map by editing the instance config `lgsm/config-lgsm/arkserver.cfg`.
+
+Simply add the line `defaultmap="MAP_NAME_HERE"`. You can find a official map list right below.
+
+### Official Map Names:
+* TheIsland
+* TheCenter
+* Ragnarok
+* ScorchedEarth_P
+* Aberration_P
+
 # Adding Mods
 
 Add `-automanagedmods` to the [[start parameters]].
