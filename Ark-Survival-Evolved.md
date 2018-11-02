@@ -42,7 +42,7 @@ All workshop mods can be found here http://steamcommunity.com/app/346110/worksho
 Collection Ids won't work directly. You need to have all the ids of the mods you want to use. One tool for getting the ids can be found here: https://tools.rusty.info/tools/stcolids/
 
 # Clusters
-To set up multiple server instances please follow this guide first:
+First you need multiple server instances. Please follow this guide if you don't know how:
 
 https://github.com/GameServerManagers/LinuxGSM/wiki/Multiple-Game-Servers
 
