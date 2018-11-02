@@ -40,3 +40,22 @@ All workshop mods can be found here http://steamcommunity.com/app/346110/worksho
 
 # Collections
 Collection Ids won't work directly. You need to have all the ids of the mods you want to use. One tool for getting the ids can be found here: https://tools.rusty.info/tools/stcolids/
+
+# Clusters
+To set up multiple server instances please follow this guide first:
+
+https://github.com/GameServerManagers/LinuxGSM/wiki/Multiple-Game-Servers
+
+Follow this guide to create server clusters:
+
+https://survivetheark.com/index.php?/forums/topic/87419-guide-cluster-setup/
+
+To change command-line parameters for your server edit your '_/lgsm/config-lgsm/arkserver/YourServerInstance.cfg_' file.
+Examle:
+```
+fn_parms(){
+  parms="\"TheIsland?SessionName=MyServerName1?AltSaveDirectoryName=Save1?Port=7777?QueryPort=27015" -NoTransferFromFiltering -clusterid=cluster1"
+} 
+```
+**Additional Notes:**
+Servers which are running on local networks sometimes have trouble traveling to other arks. A fix I have found for this is adding '?MultiHome=YourLocalIP' to your command-line parameters and Port-Forwarding your servers QueryPort(UDP) only. This _should_ make your server visible to steam but prevent others from joining your ARK.
