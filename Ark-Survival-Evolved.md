@@ -16,6 +16,7 @@ Simply add the line `defaultmap="MAP_NAME_HERE"`. You can find a official map li
 * Ragnarok
 * ScorchedEarth_P
 * Aberration_P
+* Extinction
 
 # Adding Mods
 
