@@ -59,4 +59,4 @@ fn_parms(){
 } 
 ```
 **Additional Notes:**
-Servers which are running on local networks sometimes have trouble traveling to other arks. A fix I have found for this is adding '?MultiHome=YourLocalIP' to your command-line parameters and Port-Forwarding your servers QueryPort(UDP) only. This _should_ make your server visible to steam but prevent others from joining your ARK.
+Servers which are running on local networks sometimes have trouble traveling to other arks. A fix I have found for this is adding '?MultiHome=0.0.0.0' to your command-line parameters.
