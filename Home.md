@@ -1,1 +1,1 @@
-LinuxGSM Documentation has now moved to [docs](https://docs.linuxgsm.com).
+LinuxGSM Documentation has now moved to [docs.linuxgsm.com](https://docs.linuxgsm.com).
