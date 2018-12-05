@@ -1,3 +1,4 @@
+> LinuxGSM Documentation has now moved to [docs.linuxgsm.com](https://docs.linuxgsm.com).
 LinuxGSM has now moved from a rolling release to scheduled releases. This is due to the size of the project and the requirement to better manage features and bug fixes. 
 
 LinuxGSM uses the GitFlow method of releases. Relying on master, develop, feature and hotfix branches.
