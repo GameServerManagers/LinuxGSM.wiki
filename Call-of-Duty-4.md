@@ -1,3 +1,4 @@
+> LinuxGSM Documentation has now moved to [docs.linuxgsm.com](https://docs.linuxgsm.com).
 # CoD4x
 cod4server uses CoD4x project for its server rather than the original as it fixes various bugs and adds a few features over the vanilla server. LinuxGSM developers would like to thank Cod4x team for there work on improving CoD4 servers.
 https://cod4x.me/
