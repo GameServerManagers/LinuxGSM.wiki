@@ -1,3 +1,4 @@
+> LinuxGSM Documentation has now moved to [docs.linuxgsm.com](https://docs.linuxgsm.com).
 Change password resets the TeamSpeak 3 server query password.
 
 > note: The password is given on server installation. Passwords can also be found in the logs. 
