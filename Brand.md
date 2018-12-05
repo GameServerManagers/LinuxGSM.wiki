@@ -1,3 +1,4 @@
+> LinuxGSM Documentation has now moved to [docs.linuxgsm.com](https://docs.linuxgsm.com).
 This is the LinuxGSM Brand Logo and all its variants
 
 # Logo
