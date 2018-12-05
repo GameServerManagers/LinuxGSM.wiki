@@ -1,3 +1,4 @@
+> LinuxGSM Documentation has now moved to [docs.linuxgsm.com](https://docs.linuxgsm.com).
 # Config Files
 ```
 serverfiles/ShooterGame/Saved/Config/LinuxServer/GameUserSettings.ini
