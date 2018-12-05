@@ -1,3 +1,4 @@
+> LinuxGSM Documentation has now moved to [docs.linuxgsm.com](https://docs.linuxgsm.com).
 # Headless Client
 ## Headless Client Overview
 https://community.bistudio.com/wiki/Arma_3_Headless_Client
