@@ -1,3 +1,4 @@
+> LinuxGSM Documentation has now moved to [docs.linuxgsm.com](https://docs.linuxgsm.com).
 # Automation with cronjobs
 You can set scheduled tasks with cronjobs, to run any function at any given time.  
 
