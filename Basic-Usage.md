@@ -1,3 +1,5 @@
+> LinuxGSM Documentation has now moved to [docs.linuxgsm.com](https://docs.linuxgsm.com).
+
 # Introduction
 This basic usage of LinuxGSM will help with getting started.
 For more advanced usage see pages for a specific command.
