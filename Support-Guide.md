@@ -2,9 +2,9 @@
 
 # Providing Support
 
-As the LinuxGSM has grown this project relies on volunteers to assist people with issues and ensure that issues for development are in a state that is easy to understand. This is a great help and speeds up the development process. It has become important to outline how to get involved and how to correctly provide support and vet issues for development.
+As the LinuxGSM has grown this project relies on volunteers to assist with issues and ensure that server admins are supported and issues for development are in a state that is easy to understand. This will greatly help speed up the development process. It has become important to outline how to get involved and how to correctly provide support and vet issues for development.
 
-As the project covers so many different game servers and Linux distros so it is helpful to have people with experience with all sorts of games and distros. Whether an experienced or novice server admin I'm sure you can help.
+As the project covers so many different game servers and Linux distros it is helpful to have people with experience with all sorts of games and distros. Whether an experienced or novice server admin everyone can help.
 
 This guide will help anyone interested in volunteering to assist the project and other server admins.
 
