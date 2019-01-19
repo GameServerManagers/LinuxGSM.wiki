@@ -14,6 +14,10 @@ The best way to provide support is to simply comment on issues, give pointers, r
 
 If you are interested in becoming part of the support team then please let us know on discord. The support team is responsible for ensuring that only issues ready to be seen by developers get through. This role a critical in shaping the development direction of the project. Duties include correctly labelling issues, guiding and assisting server admins to provide the correct info, editing issues to be "developer ready", migrating issues to the correct repositories and just generally helping out.
 
+## Support Team
+
 # How to provide support
 
-To ensure that all issues are dealt with in the same way a flow chart has been created as a guide on how to handle issues
+To ensure that all issues are dealt with in the same way a flow chart has been created as a guide on how to handle issues. Some labels will trigger bots that create standards responses or complete tasks..
+
+![Triage Phase](https://i.imgur.com/FG7VVHb.png)
