@@ -1,7 +1,7 @@
 
 Components are individual scripts containing functions that complete specific tasks.
 
-> Components may sometimes be referred to as function files or just functions and not be confused with functions. Components has been names as such to avoid confusion.
+> Components may sometimes be referred to as function files or just functions and not be confused with bash functions. Components have been named as such to avoid confusion.
 
 A command will call upon components to complete the command. Components may also call upon other components when required. As components are deliberately split up as they may be called upon in several commands throughout LinuxGSM.
 
@@ -65,3 +65,17 @@ Example output of `./gameserver stop`
 ++++ check_status.sh
 ++++ core_exit.sh
 ```
+
+# How Componants are Called
+
+In bash to call another bash script the `source` command is used. However in LinuxGSM this is handled by the `core_functions.sh` componant. This is becuase LinuxGSM will automatically download a componant the first time it is used then call the script.
+
+To call a componant simply add the name of the componant file e.g `info_config.sh` and the componant will be called. If a new componant is being added it must be added to the list of componant scripts in `core_functions.sh` like so.
+
+```
+info_config.sh(){
+functionfile="${FUNCNAME}"
+fn_fetch_function
+}
+```
+
