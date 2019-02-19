@@ -1,13 +1,13 @@
 In order to make LinuxGSM as coherent as possible, we adopted some code conventions to follow.  
 Here are some of them.
 
-## Variables
+# Variables
 
 ### Naming variables
 
 Variables should be made of lowercase letters only.
 
-### Defining variables
+## Defining variables
 
 Any variable should be defined through double quotes
 
@@ -15,7 +15,7 @@ Any variable should be defined through double quotes
 var="value"
 ```
 
-### Calling variables
+## Calling variables
 
 Variable should always be called between brackets and double quotes to prevent globbing and word splitting.
 
@@ -23,7 +23,7 @@ Variable should always be called between brackets and double quotes to prevent g
 echo "${var}"
 ```
 
-### Directories
+## Directories
 
 Directories are called using LinuxGSM directories variables, or relative to those.
 
@@ -34,9 +34,9 @@ cp "config.cfg" "${servercfgfullpath}"
 find "${executabledir}/bin"
 ```
 
-## Conditional checks
+# Conditional checks
 
-### Syntax
+## Syntax
 
 * The `if [ statement ]; then` should be a one-liner operation.
 * Signs comparators like ==; &lt;; &lt;=; etc. are prefered to -eq -le -lt.
@@ -50,16 +50,16 @@ if [ "${test}" == "${var}" ]; then
 fi
 ```
 
-### Checks to avoid
+## Checks to avoid
 
-#### `! -z`and `! -n`
+### `! -z`and `! -n`
 
 A `-z` check returns true if a variable is not defined.  
 A `-n` check returns true if a variable is defined.
 
 For that matter, you should use `-n` rather than `! -z` and use `-z` rather than `! -n`.
 
-## Loops
+# Loops
 
 * Loops should be a one liner statement.
 * Anything withing a loop must be tabulated one step deeper.
@@ -71,7 +71,7 @@ while [ "${var}" < "${cap}" ]; do
 done
 ```
 
-## Functions
+# Functions
 
 * Function should be named starting with `fn_` and using lowercase letters only.
 * Any recurrent task should be put into a function.
@@ -85,8 +85,7 @@ fn_myfunction(){
 }
 ```
 
-## Messages
+# Messages
 
 * Messages should be given using core\_messages.sh forms
 * Additional information messages are given in the form of echo " \* Message here"
-
