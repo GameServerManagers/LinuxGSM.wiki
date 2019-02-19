@@ -62,7 +62,7 @@ For that matter, you should use `-n` rather than `! -z` and use `-z` rather than
 # Loops
 
 * Loops should be a one liner statement.
-* Anything withing a loop must be tabulated one step deeper.
+* Anything within a loop must be tabulated one step deeper.
 
 ```bash
 while [ "${var}" < "${cap}" ]; do
@@ -70,7 +70,12 @@ while [ "${var}" < "${cap}" ]; do
     let var=var+1
 done
 ```
+# Comments
+As English is not always the native language of a developer, comments should use a formal writing style and be straight to the point. If unsure this short formal writing [guide](http://www2.ivcc.edu/rambo/tip_formal_writing_voice.htm) will help.
 
+```bash
+# Using comments help developers understand complex code, but should be used sparingly. 
+```
 # Functions
 
 * Function should be named starting with `fn_` and using lowercase letters only.
