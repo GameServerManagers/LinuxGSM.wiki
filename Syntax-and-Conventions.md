@@ -39,7 +39,7 @@ find "${executabledir}/bin"
 ## Syntax
 
 * The `if [ statement ]; then` should be a one-liner operation.
-* Signs comparators like ==; &lt;; &lt;=; etc. are prefered to -eq -le -lt.
+* Signs comparators like `==`, `lt`, `lt` etc. are prefered to `-eq`, `-le`, `-lt`.
 * Anything within an if statement must be tabulated one step deeper.
 
 Example:
@@ -49,15 +49,30 @@ if [ "${test}" == "${var}" ]; then
     mycheck="true"
 fi
 ```
+## Expression Standards
 
-## Checks to avoid
+### Avoid `! -z`and `! -n`
 
-### `! -z`and `! -n`
+`-z` true if the length of string is zero.
+`-n` True if the length of string is non-zero.
 
-A `-z` check returns true if a variable is not defined.  
-A `-n` check returns true if a variable is defined.
+### To check `var` exists Use `-v`
+Use the `-v` expression to check a var exists instead of `-z` and `-n` as it is specifically designed to check if a var exists
 
-For that matter, you should use `-n` rather than `! -z` and use `-z` rather than `! -n`.
+`-v` True if the shell variable varname is set (has been assigned a value).
+
+```bash
+if [ -v "${var}" ]; then
+ # Variable exists
+fi
+```
+```bash
+if [ ! -v "${var}" ]; then
+ # Variable does not exist
+fi
+```
+
+`-v` does not have an opposite so the `! -v` needs to be used.
 
 # Loops
 
