@@ -9,19 +9,21 @@ As the project covers so many different game servers and Linux distros it is hel
 This guide will help anyone interested in volunteering to assist the project and other server admins.
 
 # How to get Involved
+```
+support contributor > support volunteer
+```
 
-The best way to provide support is to simply comment on issues, give pointers, recommendations for development and upvote issues. If you think you can provide support then you are welcome to assist. If you spot an issue you want to work on then browse the development guides in this wiki to get started developing.
+## Support Contributor
+Anyone can contribute in supporting each other and the best way to provide support is to simply comment on issues, give advise, recommendations for development, upvote issues and join in discussions on discord. 
 
+## Support Volunteer
+If you have been helping out admins and developers as a contributor and want to take the next step to become a recognised volunteer. Becoming a volunteer can help support and guide the project
 
-## Support Team
+A support contributor is given a new layer of responsibility as a more formal point of contact for admins.
 
-If you are interested in becoming part of the support team then please let us know on discord. 
+The main role of a contributor over a volunteer is to ensure that issues get steared to the correct place to be dealt with. The github issues page is full of issues that need moderation before they are ready to go to be developed. The contributor has the ability to take action on issues as they have permissions to edit, categorise, moved and close issues.
 
-The support team is the point of contact for server admins to assist them with various issues and ensuring that their issue is in the right place.
-
-They are also responsible for ensuring that issues are ready to be seen by developers and priority issues get highlighted
-
-Duties include correctly labelling issues, guiding and assisting server admins to provide the correct info, editing issues to be "developer ready", migrating issues to the correct repositories and just generally helping out.
+A correctly moderated issue allows developers to quickly understand what needs to be done saving significant time deciphering confusing issues. 
 
 # How to provide support
 
