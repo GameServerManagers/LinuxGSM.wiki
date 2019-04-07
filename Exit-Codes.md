@@ -6,21 +6,24 @@ to see the exit code you can activate `./gameserver dev-debug`
 
 * **Code:** 0
 * **Description:** This code is returned when all is well.
-* **On Screen:** \[ OK \]
+* **On Screen Automated:** \[ OK \]
+* **On Screen Interactive:** Complete!
 * **Logfile:** PASS
 
 ## Fatal
 
 * **Code:** 1
 * **Description:** Fatal errors occur when LinuxGSM is prevented from completing its task. e.g it was unable to start a server.
-* **On Screen:** \[ FAIL \]
+* **On Screen Automated:** \[ FAIL \]
+* **On Screen Interactive:** Failure!
 * **Logfile:** FATAL
 
 ## Error
 
 * **Code:** 2
 * **Description:** An error occurs when LinuxGSM can complete its task however something went wrong. In many cases LinuxGSM will attempt to resolve errors itself.
-* **On Screen:** \[ ERROR \]
+* **On Screen Automated:** \[ ERROR \]
+* **On Screen Interactive:** Error!
 * **Logfile:** ERROR
 
 ## Warning
@@ -28,13 +31,17 @@ to see the exit code you can activate `./gameserver dev-debug`
 * **Code:** 3
 * **Description:** Warnings happen when there is something mis-configured or not setup correctly. LinuxGSM may still work but not do as expected.
 * **On Screen:** \[ WARN \]
+* **On Screen Automated:** \[ WARN \]
+* **On Screen Interactive:** Warning!
 * **Logfile:** WARN
 
 ## Info
 
 * **Code:** N/A
 * **Description:** Useful information about what LinuxGSM is currently doing.
-* **On Screen:** \[ INFO \]
+* **On Screen:** 
+* **On Screen Automated:** \[ INFO \]
+* **On Screen Interactive:** Information!
 * **Logfile:** INFO
 
 ## For Developers
