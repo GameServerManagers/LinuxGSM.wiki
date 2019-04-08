@@ -109,3 +109,20 @@ fn_myfunction(){
 
 * Messages should be given using core\_messages.sh forms
 * Additional information messages are given in the form of echo " \* Message here"
+
+## Interactive Messages
+Interactive messages are used with any commands that have interactive elements. Examples of this include Install, console and debug. There are various different alert messages available see [[Exit-Codes]] for details.
+
+```
+Warning! If fctrserver is already running it will be stopped.
+```
+
+standard echo commands are normally used to supplement an alert or if an alert is not required. Bullet points can also be used
+```
+Information! Press "CTRL+b" then "d" to exit console.
+Warning! Do NOT press CTRL+c to exit.
+* https://docs.linuxgsm.com/commands/console
+```
+
+### Characteristics
+Treat interactive messages as a standard sentence. All messages must begin with a capital and end with a full stop
