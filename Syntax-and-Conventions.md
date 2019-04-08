@@ -59,6 +59,8 @@ fi
 ### To check `var` exists Use `-v`
 Use the `-v` expression to check a var exists instead of `-z` and `-n` as it is specifically designed to check if a var exists
 
+> note: although -v is prefered somtimes -z is required to get the correct results.
+
 `-v` True if the shell variable varname is set (has been assigned a value).
 
 ```bash
@@ -109,6 +111,32 @@ fn_myfunction(){
 
 * Messages should be given using core\_messages.sh forms
 * Additional information messages are given in the form of echo " \* Message here"
+
+# Automated Messages
+Automated messages are used with any commands that are non-interactive. Examples of this include Start, Stop and Monitor.
+There are various different alert messages available see [[Exit-Codes]] for details.
+
+Each automated message starts with fn_print_dots to show a process is happening but with no known outcome.
+
+fn_print_dots
+```
+[ .... ] Starting fctrserver:
+```
+
+Once an outcome of a process is known the message uses an outcome message like `fn_print_ok` or `fn_print_fail`
+
+fn_print_ok
+```
+[  OK  ] Starting fctrserver: Factorio Server
+```
+The option of a newline is also available by appending `_nl` for example `fn_print_ok_nl`. This will add a carriage return to the message preventing it being overwritten by the next message.
+
+```
+[  OK  ] Stopping fctrserver: Graceful: CTRL+c: 2: OK
+[ .... ] Starting fctrserver: Factorio Server
+```
+### Characteristics
+Interactive messages contain extra detail at the begining of teh message that is pre-populated. Full stops must `not` be used with this type of message.
 
 ## Interactive Messages
 Interactive messages are used with any commands that have interactive elements. Examples of this include Install, console and debug. There are various different alert messages available see [[Exit-Codes]] for details.
