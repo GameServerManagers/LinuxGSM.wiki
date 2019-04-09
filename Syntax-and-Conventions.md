@@ -34,6 +34,19 @@ cp "config.cfg" "${servercfgfullpath}"
 find "${executabledir}/bin"
 ```
 
+# `if` Statements
+If statements should look like the following
+```
+if [ "${shortname}" == "csgo" ];then
+   # content
+fi
+```
+if statements with multiple options like so
+```
+if [ "${shortname}" == "csgo" ]||[ "${shortname}" == "css" ]; then
+   # content
+fi
+```
 # Conditional checks
 
 ## Syntax
