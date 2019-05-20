@@ -1,8 +1,8 @@
-Modules are individual scripts containing functions that complete specific tasks.
+Modules are individual bash scripts containing code and functions that complete specific tasks.
 
-> Modules may sometimes be referred to as function files or just functions and not be confused with bash functions. Modules have been named as such to avoid confusion.
+> Modules may sometimes be referred to as function files or just functions are located in the functions directory and not be confused with bash functions. Modules have been named as such to avoid confusion.
 
-A command will call upon modules to complete various command tasks. Modules are normaly created if a task needs to be called upon by multiple commands, or as a logical way to split large commands and modules in to smaller sub-modules.
+A command will call upon modules to complete various command tasks. Modules are normally created if a task needs to be called upon by multiple commands, or as a logical way to split large commands and modules into smaller sub-modules.
 
 Modules are located in the `functions` directory,
 ```
