@@ -12,6 +12,7 @@ fn_update_ts3_dl
 ```
 
 ## Syntax
+All functions should be formated with the following syntax.
 ```
 fn_function_name(){
   code
