@@ -10,7 +10,7 @@ lgsm/functions
 ```
 ## Module Groups
 
-Modules are split into logical group depending upon the type of task is being carried out.
+Modules are split into logical groups depending upon the type of task is being carried out.
 - alert – Sending alert notifications
 - check – completes checks before a command runs.
 - command – the command module that runs specific command tasks.
