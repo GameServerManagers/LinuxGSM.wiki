@@ -15,7 +15,7 @@ Modules are split into logical groups depending upon the type of task is being c
 - check – completes checks before a command runs.
 - command – the command module that runs specific command tasks.
 - core – core modules that are required to run LinuxGSM.
-- fix – apply game server specific fixes to allowing the game server to run correctly.
+- fix – apply game server specific fixes to allow the game server to run correctly.
 - info – gathers info from sources such as the OS and game server.
 - install - modules related to installation
 - mods – handles game server mods
@@ -23,16 +23,16 @@ Modules are split into logical groups depending upon the type of task is being c
 - update – handles updating of game servers and LinuxGSM
 
 ## Module Pointer
-Some modules such as `fix.sh` and `check.sh` are made up of smaller tasks that are split up in to sub-modules. Becuase of this these modules become pointers for their sub-modules that will upon the sub-modules as required.
+Some modules such as `fix.sh` and `check.sh` are made up of smaller tasks that are split up into sub-modules. Because of this, these modules become pointers for their sub-modules that will upon the sub-modules as required.
 
-An example of this is when check.sh will called within command_start.sh it will automaticly select which sub-module tasks are required  and run them.
+An example of this is when check.sh will be called within command_start.sh, it will automatically select which sub-module tasks are required and run them.
 
 ## Core Modules
 Core modules handle vital are required by LinuxGSM. These include download, getopt, messages, exit, trap
 
 ## Module Order
 
-Modules will launch in sequence as they are required by commands. The following modules will normally run in thw following order when a command is executed:
+Modules will launch in sequence as they are required by commands. The following modules will normally run in the following order when a command is executed:
 ```
 core
 command
@@ -72,11 +72,11 @@ Example output of `./gameserver stop`
 ++++ core_exit.sh
 ```
 
-# How Componants are Called
+# How Components are Called
 
-In bash to call another bash script the `source` command is used. However in LinuxGSM this is handled by the `core_functions.sh` module. This allowsLinuxGSM automatically download a module the first time it is used then call the script.
+In bash to call another bash script the `source` command is used. However, in LinuxGSM this is handled by the `core_functions.sh` module. This allowsLinuxGSM automatically download a module the first time it is used then call the script.
 
-To call a module simply add the name of the module file e.g `info_config.sh` and the module will be called. If a new module is being added it must be added to the list of componant scripts in `core_functions.sh` like so.
+To call a module simply add the name of the module file e.g `info_config.sh` and the module will be called. If a new module is being added it must be added to the list of component scripts in `core_functions.sh` like so.
 
 ```
 info_config.sh(){
@@ -84,4 +84,3 @@ functionfile="${FUNCNAME}"
 fn_fetch_function
 }
 ```
-
