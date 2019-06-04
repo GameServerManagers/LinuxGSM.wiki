@@ -72,11 +72,11 @@ Example output of `./gameserver stop`
 ++++ core_exit.sh
 ```
 
-# How Components are Called
+# How Modules are Called
 
-In bash to call another bash script the `source` command is used. However, in LinuxGSM this is handled by the `core_functions.sh` module. This allowsLinuxGSM automatically download a module the first time it is used then call the script.
+In bash to call another bash script the `source` command is used. However, in LinuxGSM this is handled by the `core_functions.sh` module. This allows LinuxGSM automatically download a module the first time it is used then call the script.
 
-To call a module simply add the name of the module file e.g `info_config.sh` and the module will be called. If a new module is being added it must be added to the list of component scripts in `core_functions.sh` like so.
+To call a module simply add the name of the module file e.g `info_config.sh` and the module will be called. If a new module is being added it must be added to the list of modules in `core_functions.sh` like so.
 
 ```
 info_config.sh(){
