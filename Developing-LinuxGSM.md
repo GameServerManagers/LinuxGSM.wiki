@@ -4,7 +4,7 @@ As a user, it will allow you for a better understanding of how LinuxGSM works. A
 
 ## Generalities
 
-LinuxGSM `./gameserver` script is important but is not the core part of the script. The point is to keep it as simple as possible for users to be able to edit it \(settings are located in this file\) but get most actual functions into script files so that users can update them with `./gameserver update-functions`. Most script routines are done through those functions. Some are global ones for all LinuxGSM servers, while some others are a little more specific. Some checks are based on the "gamename", some others on the "engine". We will get through most of that into this guide.
+LinuxGSM `./gameserver` script is important but is not the core part of the script. The point is to keep it as simple as possible for users to be able to edit it \(settings are located in this file\) but get most actual functions into script files so that users can update them with `./gameserver update-lgsm`. Most script routines are done through those functions. Some are global ones for all LinuxGSM servers, while some others are a little more specific. Some checks are based on the "gamename", some others on the "engine". We will get through most of that into this guide.
 
 ### Main Executable
 
@@ -12,7 +12,7 @@ The main executable file `linuxgsm.sh` or `gameserver.sh` is what the admin inte
 
 `linuxgsm.sh`is designed to used for installation of a specific game server. You can run `./linuxgsm.sh install` to get a menu of the available servers or `./linuxgsm.sh gameserver` to install the specific game server.
 
-To install a specific server `linuxgsm.sh` first downloads a complete list of all available servers from `serverlist.csv`. This file contains variables required to identify the server; `${gamename}`, `${shortname}` and `${servername}`. When installing a game server `linuxgsm.sh` simply copies itself using the`${servername}` variable as the script name and inserting the other variables in to the copied file. The added variables allow LinuxGSM to know which server the admin selected.
+To install a specific server `linuxgsm.sh` first downloads a complete list of all available servers from `serverlist.csv`. This file contains variables required to identify the server; `${gamename}`, `${shortname}` and `${servername}`. When installing a game server `linuxgsm.sh` simply copies itself using the`${servername}` variable as the script name and inserting the other variables into the copied file. The added variables allow LinuxGSM to know which server the admin selected.
 
 An admin can also run the install again if they want multiple \[\[instances\]\] of the same server. This will give and output of `gameserver-2`,`gameserver-3` etc as the file name.
 
@@ -141,7 +141,7 @@ Syntax: `fn_script_log "Message goes here."` Output: `## Feb 28 14:56:58 ut99-se
 
 ### Checks
 
-Any script file must run `check.sh` at some point. Within `check.sh`, you will then chose what tests to run for a given function. The syntax of check.sh is a bit counter intuitive: `local allowed_commands_array=( )` is the variable where you will enter the functions into which you need to run the following check.
+Any script file must run `check.sh` at some point. Within `check.sh`, you will then choose what tests to run for a given function. The syntax of check.sh is a bit counter-intuitive: `local allowed_commands_array=( )` is the variable where you will enter the functions into which you need to run the following check.
 
 There are several checks available:
 
@@ -178,18 +178,18 @@ Sometimes, another script is required, such as for TeamSpeak 3: `update_ts3.sh`
 
 ### Versioning
 
-At the moment, only the main "gameserver" script has a version number. Syntax is pretty easy, it's all incremental, based on the date: `version="YYMMDD"`
+At the moment, only the main "gameserver" script has a version number. The syntax is pretty easy, it's all incremental, based on the date: `version="YYMMDD"`
 
 ## Testing and debugging your code
 
-### Working from your own github branch
+### Working from your own GitHub branch
 
 You will usually be developing onto your own repo. Using your own repo instead of the original one is quite easy.
 
-1. Display your main "gameserver" file on github, and select "Raw".
+1. Display your main "gameserver" file on GitHub, and select "Raw".
 2. Make a test user, login to it
 3. wget your Raw link and chmod +x the script.
-4. Edit your "gameserver" file by changing github information to your username and repo and branch.
+4. Edit your "gameserver" file by changing GitHub information to your username and repo and branch.
 
    ```bash
    ## Github Branch Select
@@ -200,17 +200,17 @@ You will usually be developing onto your own repo. Using your own repo instead o
    githubbranch="YourBranchName"
    ```
 
-Now, any command you run will get your own github files, and after any change you make on your repo, `./gameserver uf` will grab new files. If you make a change and that `./gameserver uf` don't get them, it means you were too quick, and that your curl still have old files in cache; in this case, you'll need to wait a few minutes to get your modifications.
+Now, any command you run will get your own GitHub files, and after any change you make on your repo, `./gameserver uf` will grab new files. If you make a change and that `./gameserver uf` don't get them, it means you were too quick, and that your curl still has old files in cache; in this case, you'll need to wait a few minutes to get your modifications.
 
 ### How to test
 
-You need to make sure that all needed commands displayed in opt work properly. So just run `./gameserver` to show available commands, then try commands one by one. Common procedure is to first work on command\_install, then start, then stop, then debug, then details, then monitor.
+You need to make sure that all needed commands displayed in opt work properly. So just run `./gameserver` to show available commands, then try commands one by one. A common procedure is to first work on command\_install, then start, then stop, then debug, then details, then monitor.
 
 ### Oops, I found a bug!
 
-If your found a bug, either you'll instantly know how to fix it, or you won't. And either it will be a bug caused by your own code or a bug into LinuxGSM itself. So let's address those cases.
+If you found a bug, either you'll instantly know how to fix it, or you won't. And either it will be a bug caused by your own code or a bug into LinuxGSM itself. So let's address those cases.
 
 1. It's caused by your own code parts and you know how to fix it: Just go on and fix it.
-2. It's caused by your own code parts but you got no idea why: Use `./gameserver dev-debug` that will add a very detailed log into your rootdir that might help you figuring this out. To disable the dev-debug mode, just re-run the command. If you still can't find why it's not working, come get help on Discord's \#gsm-development channel or Github issue that might have been created for this issue.
+2. It's caused by your own code parts but you got no idea why: Use `./gameserver dev-debug` that will add a very detailed log into your rootdir that might help you figure this out. To disable the dev-debug mode, just re-run the command. If you still can't find why it's not working, come get help on Discord's \#gsm-development channel or Github issue that might have been created for this issue.
 3. You found a bug into LinuxGSM itself. First, you need to be sure that it's really a bug that affects every game, by testing with another game onto the original repo, otherwise, if it only affects your game, you will usually just need to add a clever conditional check to fix the issue.
 
