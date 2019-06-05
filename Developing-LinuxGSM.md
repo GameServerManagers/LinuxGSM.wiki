@@ -4,7 +4,7 @@ As a user, it will allow you for a better understanding of how LinuxGSM works. A
 
 ## Generalities
 
-The LinuxGSM _executable_ `./gameserver` is the main entry point for users, their main interactions will be with this script. However, from a development perspective, this is only the gateway as it simply does initial the bootstrap and points and to the commands and modules of LinuxGSM which are stored elsewhere. LinuxGSM is made up of many (mainly bash) smaller scripts (modules) that interact with each other to complete a set of tasks. A command will complete its set of tasks using the LinuxGSM modules.  
+The LinuxGSM _executable_ `./gameserver` is the main entry point for users, their main interactions will be with this script. However, from a development perspective, this is only the gateway as it simply does initial the bootstrap and points and to the commands and modules that are stored elsewhere. LinuxGSM is made up of many (mainly bash) smaller scripts (modules) that interact with each other to complete a set of tasks. A command will complete its set of tasks using the LinuxGSM modules.  
 
 ### Main Executable
 
