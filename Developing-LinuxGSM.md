@@ -2,35 +2,44 @@ This page has been designed to help you learn how LinuxGSM code works.
 
 As a user, it will allow you for a better understanding of how LinuxGSM works. As a developer, it will help you with adding new servers, fixing bugs and adding new features.
 
-## Generalities
+# Generalities
 
-The LinuxGSM _executable_ `./gameserver` is the main entry point for users, their main interactions will be with this script. However, from a development perspective, this is only the gateway as it simply does initial the bootstrap and points and to the commands and modules that are stored elsewhere. LinuxGSM is made up of many (mainly bash) smaller scripts (modules) that interact with each other to complete a set of tasks. A command will complete its set of tasks using the LinuxGSM modules.  
+The LinuxGSM _executable_ `./gameserver` is the main entry point for users, their main interactions will be with this script. However, from a development perspective, this is only the gateway as it simply does initial the bootstrap and points to the commands and modules that are stored elsewhere. LinuxGSM is made up of many smaller (mainly bash) scripts (modules) that interact with each other to complete a set of tasks. A command will complete its set of tasks using the LinuxGSM modules.  
 
-### Main Executable
+# Main Executable
 
-The main executable file `linuxgsm.sh` or `gameserver.sh` is what the admin interacts with to run commands.
+The main executable file `linuxgsm.sh` or `gameserver.sh` is what the user interacts with to run commands.
 
-`linuxgsm.sh`is designed to used for installation of a specific game server. You can run `./linuxgsm.sh install` to get a menu of the available servers or `./linuxgsm.sh gameserver` to install the specific game server.
+`linuxgsm.sh`is designed to be used for the installation of a specific game server. You can run `./linuxgsm.sh install` to get a menu of the available servers or `./linuxgsm.sh gameserver` to install the specific game server.
 
-To install a specific server `linuxgsm.sh` first downloads a complete list of all available servers from `serverlist.csv`. This file contains variables required to identify the server; `${gamename}`, `${shortname}` and `${servername}`. When installing a game server `linuxgsm.sh` simply copies itself using the`${servername}` variable as the script name and inserting the other variables into the copied file. The added variables allow LinuxGSM to know which server the admin selected.
+To install a specific server `linuxgsm.sh` first downloads a complete list of all available servers from `serverlist.csv`. This file contains variables required to identify the server; `${gamename}`, `${shortname}` and `${servername}`. When installing a game server `linuxgsm.sh` copies itself using the`${servername}` variable as the script name and inserting the other variables into the copied file. The added variables allow LinuxGSM to know which server the user selected.
 
-An admin can also run the install again if they want multiple \[\[instances\]\] of the same server. This will give and output of `gameserver-2`,`gameserver-3` etc as the file name.
+A user can also run the install again if they want multiple \[\[instances\]\] of the same server. This will give an output of `gameserver-2`,`gameserver-3` etc as the file name.
 
-#### Directories
+# Directories
 
-All working directories are set through variables.
+All LinuxGSM directories are set through the following variables.
 
-* ${rootdir} \| The top level directory for LinuxGSM
-* \|\_\_ ${lgsmdir} \| lgsm \|Contains all LinuxGSM related files
-* \|_\_\_\_ ${functionsdir} \| functions \| All LinuxGSM script functions
-* \|_\_\_\_ ${libdir} \| lib \| any lib files required for game servers
-* \|_\_\_\_ ${tmpdir} \| tmp \| Temp directory
-* \|\_ ${serverfiles} \| serverfiles \| the game server files \(binary,maps, models etc\)
-* \|\_ ${backupdir} \| backups \| Backups are saved here
-* \|\_ ${scriptlogdir} \| "${rootdir}/log/script" \| Contains LinuxGSM logs
-* \|\_ ${consolelogdir} \| "${rootdir}/log/console" \| Contains TMUX \(console output\) logs
+* `${rootdir}` \| The top level directory for LinuxGSM
+* \|\_\_ `${lgsmdir}` \| lgsm \|Contains all LinuxGSM related files
+* \|_\_\_\_ `${functionsdir}` \| functions \| All LinuxGSM script functions
+* \|_\_\_\_ `${libdir}` \| lib \| any lib files required for game servers
+* \|_\_\_\_ `${tmpdir}` \| tmp \| Temp directory
+* \|\_ `${serverfiles}` \| serverfiles \| the game server files \(binary,maps, models etc\)
+* \|\_ `${backupdir}` \| backups \| Backups are saved here
+* \|\_ `${scriptlogdir}` \| "${rootdir}/log/script" \| Contains LinuxGSM logs
+* \|\_ `${consolelogdir}` \| "${rootdir}/log/console" \| Contains TMUX \(console output\) logs
 
-Developers note: you will need to have a closer look at `## Server Specific Directories`
+## Server Specific Directories
+Each game server also has its own specific directories these are defined through the following variables
+## Server Specific Directories
+* `${systemdir}` | `${serverfiles}/ShooterGame` |
+* `${executabledir}` | `${systemdir}/Binaries/Linux` | Location of the binary file
+* `${executable}` | `./ShooterGameServer` | The binary file
+* `${servercfgdir}` | `${systemdir}/Saved/Config/LinuxServer` | Server config location
+* `${servercfg}` | `GameUserSettings.ini` | Server config name
+* `${servercfgdefault}` | `GameUserSettings.ini` | Default Server config name
+* `${servercfgfullpath} `| `${servercfgdir}/${servercfg}` | Default Server config location
 
 #### Server Specific Information
 
