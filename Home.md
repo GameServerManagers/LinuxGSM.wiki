@@ -5,4 +5,4 @@
   </h1>
 
 * [docs.linuxgsm.com](Documentation).
-* [dev-docs.linuxgsm.com](Developer Documentation)
+* [dev-docs.linuxgsm.com](Developer Documentation).
