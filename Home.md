@@ -4,5 +4,5 @@
   <br>
   </h1>
 
-* [docs.linuxgsm.com](Documentation).
-* [dev-docs.linuxgsm.com](Developer Documentation).
+* [https://docs.linuxgsm.com](Documentation).
+* [https://dev-docs.linuxgsm.com](Developer Documentation).
